@@ -1,0 +1,122 @@
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    color: white;
+}
+
+/* ===== WRAPPER (FULL CENTER) ===== */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== CARD ===== */
+.auth-card {
+    width: 420px;
+    padding: 40px 32px;
+    border-radius: 20px;
+    background: #111;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    text-align: center; /* ⬅️ INI KUNCI */
+}
+
+/* ===== HEADER ===== */
+.auth-header h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.auth-subtitle {
+    font-size: 13px;
+    opacity: 0.7;
+    margin-bottom: 28px;
+}
+
+/* ===== FORM ===== */
+.auth-form {
+    text-align: center;
+}
+
+.auth-form label {
+    display: block;
+    text-align: left;
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 6px;
+}
+
+/* ===== INPUT ===== */
+.auth-input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    background: #0b0b0b;
+    color: white;
+    outline: none;
+}
+
+.auth-input:focus {
+    border-color: #d81f1f;
+}
+
+/* ===== FORGOT ===== */
+.forgot-link {
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.forgot-link a {
+    color: #d81f1f;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.forgot-link a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+
+/* ===== BUTTON ===== */
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #d81f1f;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== FOOTER ===== */
+.auth-footer {
+    margin-top: 18px;
+    font-size: 13px;
+    opacity: 0.7;
+    text-align: center;
+}
+
+.auth-footer a {
+    color: #d81f1f;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}

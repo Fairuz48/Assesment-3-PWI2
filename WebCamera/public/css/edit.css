@@ -1,0 +1,170 @@
+/* ===== SNAPZ EDITOR THEME ===== */
+
+.edit-body { 
+    background: radial-gradient(circle at top, #1a1a1a, #000); 
+    color: #ffffff; 
+    height: 100vh; 
+    display: flex; 
+    font-family: Arial, sans-serif; 
+    overflow: hidden; 
+}
+
+/* ===== MAIN PREVIEW PANEL ===== */
+.main-editor { 
+    flex: 3; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    position: relative; 
+    border-right: 2px solid #2a2a2a; 
+    background: #0b0b0b; 
+}
+
+/* IMAGE CANVAS */
+.canvas-container { 
+    position: relative; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.7);
+}
+
+#editingImage { 
+    max-width: 500px; 
+    display: block; 
+    border-radius: 14px;
+}
+
+/* FRAME OVERLAY */
+.frame-overlay {
+    position: absolute; 
+    inset: 0;
+    pointer-events: none; 
+    background-size: 100% 100%;
+    z-index: 10;
+}
+
+/* ===== CONTROL PANEL ===== */
+.control-panel { 
+    flex: 1; 
+    padding: 24px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 18px; 
+    background: #111; 
+    overflow-y: auto; 
+}
+
+/* ===== BUTTONS ===== */
+.btn-group { 
+    display: grid; 
+    gap: 12px; 
+}
+
+.btn-cyber { 
+    background: transparent; 
+    border: 1px solid #d81f1f; 
+    color: #ffffff;
+    padding: 12px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    transition: 0.25s; 
+    font-size: 12px;
+    border-radius: 12px;
+}
+
+.btn-cyber:hover { 
+    background: rgba(216, 31, 31, 0.15); 
+    box-shadow: 0 0 12px rgba(216, 31, 31, 0.6); 
+}
+
+.btn-danger-cyber { 
+    border-color: #ff4d4d; 
+    color: #ff4d4d; 
+}
+
+.btn-danger-cyber:hover { 
+    background: rgba(255, 77, 77, 0.15); 
+    box-shadow: 0 0 12px rgba(255, 77, 77, 0.6); 
+}
+
+/* ===== COLLAGE SECTION ===== */
+#collage-section { 
+    border: 1px solid #2a2a2a; 
+    padding: 12px; 
+    background: #0b0b0b; 
+    border-radius: 14px;
+}
+
+.collage-grid-select { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+    margin-top: 12px; 
+}
+
+.collage-thumb { 
+    width: 100%; 
+    aspect-ratio: 1/1; 
+    object-fit: cover; 
+    border-radius: 10px;
+    border: 1px solid #333; 
+    cursor: pointer; 
+    opacity: 0.4; 
+    transition: 0.25s; 
+}
+
+.collage-thumb:hover { 
+    opacity: 0.7; 
+}
+
+.collage-thumb.selected { 
+    opacity: 1; 
+    border-color: #d81f1f; 
+    box-shadow: 0 0 10px rgba(216,31,31,0.7); 
+}
+
+/* ===== FRAME SELECTOR ===== */
+.frame-selector { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 10px; 
+}
+
+.frame-thumb { 
+    width: 100%; 
+    border-radius: 10px;
+    border: 1px solid #333; 
+    cursor: pointer; 
+    opacity: 0.6; 
+    transition: 0.25s;
+}
+
+.frame-thumb:hover {
+    opacity: 0.85;
+}
+
+.frame-thumb.active { 
+    opacity: 1; 
+    border-color: #d81f1f; 
+    box-shadow: 0 0 10px rgba(216,31,31,0.7);
+}
+
+/* ===== COLLAGE GRID DISPLAY ===== */
+.collage-display-grid { 
+    display: grid; 
+    gap: 6px; 
+    width: 500px; 
+    height: 500px; 
+}
+
+.collage-img-item {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}

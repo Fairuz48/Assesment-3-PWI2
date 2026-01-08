@@ -1,0 +1,203 @@
+.camera-page {
+    margin-top: 80px;
+}
+
+.camera-box {
+    width: 720px;
+    height: 400px;
+    background: #111;
+    border-radius: 20px;
+}
+.camera-page {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.camera-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* CAMERA BOX */
+.camera-box {
+    width: 720px;
+    height: 400px;
+    background: #0d0d0d;
+    border-radius: 22px;
+    padding: 12px;
+    box-shadow:
+        0 0 40px rgba(0, 0, 0, 0.9),
+        inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+video,
+canvas {
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+canvas {
+    display: none;
+}
+
+/* CONTROLS */
+.camera-controls {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 12px 30px;
+    border-radius: 50px;
+    border: 2px solid #7a1b1b;
+    box-shadow: 0 0 25px rgba(183, 46, 46, 0.4);
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+/* BUTTONS */
+.icon-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 2px solid #555;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 26px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+.icon-btn.capture {
+    background: #b72e2e;
+    border: 3px solid #8f2222;
+    box-shadow: 0 0 15px rgba(183, 46, 46, 0.6);
+}
+
+/* FRAME OVERLAY */
+.frame-overlay {
+    position: absolute;
+    inset: 12px;
+    width: calc(100% - 24px);
+    height: calc(100% - 24px);
+    pointer-events: none;
+    display: none;
+    border-radius: 14px;
+}
+
+/* CAMERA BOX POSITION */
+.camera-box {
+    position: relative;
+}
+
+/* FRAMES SECTION */
+.frames-section {
+    margin-top: 60px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.frames-title {
+    margin-bottom: 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* GRID 2 KOLOM */
+.frames-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+/* FRAME CARD */
+.frame-card {
+    background: #050505;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* FRAME PREVIEW */
+.frame-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #000;
+}
+
+/* USE BUTTON */
+.frame-use {
+    margin-top: 18px;
+    background: #d81f1f;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.frame-use:hover {
+    opacity: 0.9;
+}
+
+/* Efek flash saat capture */
+video {
+    transition: filter 0.1s ease;
+}
+
+/* Notifikasi capture */
+#notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #b72e2e;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    display: none;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+/* Efek Kedip Hitam */
+.flash-effect {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: black; /* Ubah jadi hitam */
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Animasi lebih cepat agar terasa seperti shutter */
+.animate-flash {
+    animation: shutter-blink 0.2s ease-in-out;
+}
+
+@keyframes shutter-blink {
+    0% { opacity: 0; }
+    50% { opacity: 1; } /* Hitam pekat di tengah animasi */
+    100% { opacity: 0; }
+}

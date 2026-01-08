@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #0b0b0b;
+    color: white;
+}
+
+/* =====================
+   MENU BUTTON (☰)
+===================== */
+.menu-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 3000;              /* ⬅️ DITINGGIKAN (KRUSIAL) */
+    background: #d81f1f;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    pointer-events: auto;       /* ⬅️ PASTI BISA DIKLIK */
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 260px;
+    height: 100vh;
+    background: #d81f1f;
+    transition: left 0.3s ease;
+    z-index: 2000;              /* ⬅️ DI BAWAH menu-btn */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+/* =====================
+   SIDEBAR HEADER
+===================== */
+.sidebar-header {
+    padding: 25px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sidebar-title {
+    display: inline-block;
+    margin-left: 45px;  /* geser SnapZ ke kanan */
+    margin-top: 9px;    /* turunkan SnapZ sedikit */
+}
+
+/* =====================
+   MENU LIST
+===================== */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li a {
+    display: block;               /* ⬅️ WAJIB agar bisa diklik */
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.menu li a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* =====================
+   PROFILE
+===================== */
+.profile {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.profile img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+/* =====================
+   CONTENT
+===================== */
+.content {
+    padding: 40px;
+    position: relative;
+    z-index: 1;   /* ⬅️ DI BAWAH menu-btn & sidebar */
+}
